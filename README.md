@@ -40,4 +40,21 @@ With **15+ years of commercial experience in the Saudi market (including Zain Te
 
 ### 🤝 Available for Remote Roles
 Open to **Full-Time or Contract Remote Opportunities** across the GCC and global markets in:
-`Software Development` • `Android App Development` • `UI/UX & Graphic Design` • `Digital Marketing & Sales`
+`Software Development` • `Android App Development` • `UI/UX & Graphic Design` • `Digital Marketing & Sales`📌 GitHub Profile & Portfolio:
+https://github.com/khaledee123
+
+🛒 Full-Stack E-Commerce Project:
+https://github.com/khaledee123/khaled-fullstack-commerce
+
+🔍 Remote Job Scout (Automation Tool):
+https://github.com/khaledee123/remote-job-scout
+
+⚙️ ARBITRIX Software Solution:
+https://github.com/khaledee123/ARBITRIX
+
+📈 SMM Panel Front-End Interface:
+https://github.com/khaledee123/smm-panel.
+
+📱 Direct WhatsApp:
+https://wa.me/201550800239
+
